@@ -10,7 +10,7 @@ struct item
 void main()
 {
     struct item item[100];
-    int i,N,flag=0,l;
+    int i,N,flag=0,l,index;
     printf("Enter number of items:-");
     scanf("%d",&N);
 
@@ -37,19 +37,20 @@ void main()
 
     printf("Enter id for update:-");
     scanf("%d",&l);
-    printf("Enter new name :-");
-    scanf("%s",item[l].name);
-    printf("Enter new price-");
-    scanf("%d",&item[l].price);
-
     for(i=0;i<N;i++)
     {
         if(l==item[i].id)
         {
+            index=i;
             flag++;
             break;
         }
+
     }
+    printf("Enter new name :-");
+    scanf("%s",item[index].name);
+    printf("Enter new price-");
+    scanf("%d",&item[index].price);
     if(flag==0)
     {
         printf("Id not found!\n");
