@@ -1,2 +1,2 @@
 # DDU-IT-SEM-1
-C Language Program.
+C Language Programs.
