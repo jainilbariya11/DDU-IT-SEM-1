@@ -10,7 +10,7 @@ It’s decided to increase the salary as per the following rules.
  Salary > 50000 and experience>20 years: 5% increase.
  (Consider Experience=current year-joining year)*/
 
-//Here pointers are used to pass the aaddress, its not asked in the question to use pointers but i have used for practice
+//Here pointers are used to pass the address, its not asked in the question to use pointers but I have used for practice
 #include<stdio.h>
 struct ed
 {
