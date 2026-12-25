@@ -49,7 +49,7 @@ int main()
     for(int i=0;i<3;i++)
     {
 	printf("%d\n",emp[i].id);
-	printf("%s\name",emp[i].name);
+	printf("%s\n",emp[i].name);
 	printf("%d\n",emp[i].salary);
 	printf("%d\n",emp[i].jy);
 }
