@@ -19,19 +19,10 @@ int main()
 	}
 	for(i=0;i<5;i++)
 	{
-		if(i%2==0)
-		{
+		
 			printf("%d",*(p1+i));
 			printf("%d",*(p2-i));
 			
-		}
-		if(i%2!=0)
-		{
-			printf("%d",*(p1+i));
-			printf("%d",*(p2-i));
-        }
-		
-		
 	}
 	return 0;
 }
