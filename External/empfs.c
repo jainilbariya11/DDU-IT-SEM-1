@@ -1,3 +1,16 @@
+/*By applying the concept of a function having structure as an argument to that
+function, write the following C Program.
+
+Create a structure DATA to store the information for 10 employees. This
+information contains Employee’s ID number, name, salary, and joining year.
+It’s decided to increase the salary as per the following rules.
+
+ Salary<=20000 and experience>5 years: 20% increase.
+ Salary<=50000 but >20000 and experience>10 years: 10% increase.
+ Salary > 50000 and experience>20 years: 5% increase.
+ (Consider Experience=current year-joining year)*/
+
+//Here pointers are used to pass the aaddress, its not asked in the question to use pointers but i have used for practice
 #include<stdio.h>
 struct ed
 {
