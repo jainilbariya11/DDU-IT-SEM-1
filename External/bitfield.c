@@ -53,7 +53,7 @@ int main() {
         printf("Number of children (0-15): ");
         scanf("%u", &c);
 
-        // Assign values to bit fields
+        // Assign values to bit fields. This step is compulsory as we cannot use bitfield members with scanf, so we assaign scanf values to a temporary variable and then assign those values to members.
         p[i].gender = g;
         p[i].age = a;
         p[i].marriage_status = m;
